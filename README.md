@@ -8,6 +8,7 @@ Das Spiel lädt die Dateien einmalig in den Browser-Speicher. Die Website selbst
 | `melbourne/v1/` | Strecke Melbourne: Geometrie (`geo/`), Texturen (`tex/m`, `tex/h`), Licht (`licht/m`, `licht/h`), Paketlisten `manifest_m.json` (Mittel) und `manifest_h.json` (Hoch) |
 | `monza/v1/` | Strecke Monza, gleicher Aufbau wie Melbourne |
 | `spa/v1/` | Strecke Spa-Francorchamps, gleicher Aufbau, zusätzlich Höhenraster `geo/hoehe.bin` (int16 in cm, 4-m-Raster) |
+| `zandvoort/v1/` | Strecke Zandvoort, gleicher Aufbau wie Spa (mit Höhenraster) |
 | `autos/v1/` | Fahrzeuge im GFLM-Format, umlackierbar |
 | `lib/` | three.js r128 (MIT-Lizenz) |
 
@@ -15,9 +16,9 @@ Das Spiel lädt die Dateien einmalig in den Browser-Speicher. Die Website selbst
 
 ### Strecke und Umgebung
 - Streckenverlauf: [TUM Racetrack Database](https://github.com/TUMFTM/racetrack-database), LGPL-3.0 (Melbourne, Monza)
-- Streckenverlauf Spa: Daten © [OpenStreetMap-Mitwirkende](https://www.openstreetmap.org/copyright), ODbL 1.0
+- Streckenverlauf Spa und Zandvoort: Daten © [OpenStreetMap-Mitwirkende](https://www.openstreetmap.org/copyright), ODbL 1.0
 - Umgebung (Gelände, Gebäude, See, Wege): Daten © [OpenStreetMap-Mitwirkende](https://www.openstreetmap.org/copyright), ODbL 1.0
-- Gelände Spa: Copernicus DEM GLO-30, © DLR e.V. 2010–2014 und © Airbus Defence and Space GmbH 2014–2018, bereitgestellt im Rahmen von COPERNICUS durch die Europäische Union und die ESA
+- Gelände Spa und Zandvoort: Copernicus DEM GLO-30, © DLR e.V. 2010–2014 und © Airbus Defence and Space GmbH 2014–2018, bereitgestellt im Rahmen von COPERNICUS durch die Europäische Union und die ESA
 - Texturen und Bäume: [Poly Haven](https://polyhaven.com), CC0
 
 ### Fahrzeuge (alle CC BY 4.0)
